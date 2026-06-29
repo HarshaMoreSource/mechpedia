@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicles - Military Vehicle Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Military Vehicle Archive</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="page-header">
+    <h1>Military Vehicles</h1>
+    <p>Explore different military vehicles by type, country, and era.</p>
+</section>
+
+<section class="search-section">
+    <input type="text" id="searchInput" placeholder="Search vehicles by name, country, or type...">
+
+    <div class="filter-box">
+        <select id="typeFilter">
+            <option value="all">All Types</option>
+            <option value="tank">Tank</option>
+            <option value="aircraft">Aircraft</option>
+            <option value="carrier">Carrier</option>
+            <option value="drone">Drone</option>
+        </select>
+
+        <select id="countryFilter">
+            <option value="all">All Countries</option>
+            <option value="united states">United States</option>
+            <option value="russia">Russia</option>
+            <option value="india">India</option>
+            <option value="germany">Germany</option>
+        </select>
+        
+        <select id="eraFilter">
+            <option value="all">All Eras</option>
+            <option value="modern">Modern</option>
+            <option value="world war ii">World War II</option>
+        </select>
+        
+        <select id="sortFilter">
+            <option value="default">Default Order</option>
+            <option value="name-az">Name A-Z</option>
+            <option value="name-za">Name Z-A</option>
+            <option value="year-old-new">Year Old-New</option>
+            <option value="year-new-old">Year New-Old</option>
+        </select>
+
+        <button id="resetButton">Reset Filters</button>
+    </div>
+</section>
+
+<section class="add-vehicle-section">
+    <h2>Add New Vehicle</h2>
+
+    <form id="addVehicleForm">
+        <input type="text" id="newName" placeholder="Vehicle name">
+        <input type="text" id="newCountry" placeholder="Country">
+        <input type="text" id="newType" placeholder="Type">
+        <input type="text" id="newCategory" placeholder="Category: tank, aircraft, carrier, drone">
+        <input type="text" id="newEra" placeholder="Era: modern or world war ii">
+        <input type="number" id="newYear" placeholder="Year">
+        <textarea id="newDescription" placeholder="Description"></textarea>
+
+        <button type="submit">Add Vehicle</button>
+    </form>
+
+    <p id="addVehicleMessage"></p>
+</section>
+
+<p id="vehicleCount">Showing 6 vehicle(s)</p>
+
+<div class="favorites-summary">
+    <p id="favoriteCount">Favorites: 0</p>
+    <button id="clearFavoritesButton">Clear Favorites</button>
+</div>
+
+
+<section class="vehicle-container">
+    
+</section>
+
+<p id="noResults">No vehicles found.</p>
+
+<section id="detailsSection" class="details-section">
+    <h2>Vehicle Details</h2>
+    <h3 id="detailsTitle">Select a vehicle</h3>
+    <p id="detailsText">Click the View Details button on any vehicle card to see more information here.</p>
+    <p id="detailsSpecs"></p>
+    <button id="clearDetailsButton">Clear Details</button>
+</section>
+
+<footer>
+    <p>© 2026 Military Vehicle Archive | Full-Stack Web Development Practice Project</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
